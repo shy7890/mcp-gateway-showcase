@@ -2,6 +2,8 @@
 name = "mcp-gateway-showcase"
 version = "0.1.0"
 description = "双节点 MCP 网关的脱敏展示实现：鉴权、短时 JWT 桥接、上游韧性与错误语义"
+license = "LicenseRef-MITNC-1.0"
+license-files = ["LICENSE"]
 requires-python = ">=3.11"
 dependencies = [
     "fastmcp>=3.4.4,<4",

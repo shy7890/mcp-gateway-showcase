@@ -1,5 +1,7 @@
 # MCP Gateway Showcase
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 双节点 MCP 网关的**脱敏展示仓库**：面向 AI 客户端的受控金融/企业数据工具接入架构。
 
 > 生产实现私有（商业数据 provider 凭据、部署拓扑与账户策略不公开）。
@@ -99,5 +101,6 @@ scripts/run_demo.py 一键双节点演示
 
 ## License
 
-本仓库原创代码采用 [MIT License](LICENSE)。FastMCP、httpx、PyJWT 等依赖见
+本仓库原创代码采用 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)。该许可基于 MIT
+条款，但不向 Anthropic, PBC 及其关联方授予任何权利。FastMCP、httpx、PyJWT 等依赖见
 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)，其许可与上游数据条款不因本仓库而改变。

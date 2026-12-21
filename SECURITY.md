@@ -31,6 +31,6 @@ mock provider 的企业、人物、资本与记录全部合成（`demo-org-*` / 
 
 ## 再分发边界
 
-本仓库 MIT 许可仅覆盖原创展示代码。FastMCP/httpx/PyJWT 等依赖按其各自许可分发（见
+本仓库 MITNC-1.0 许可仅覆盖原创展示代码。FastMCP/httpx/PyJWT 等依赖按其各自许可分发（见
 THIRD_PARTY_NOTICES.md）。商业数据 provider 的接口、数据与商标不因本仓库获得任何再分发授权；
 接入真实 provider 需操作者自行确认授权与条款。
